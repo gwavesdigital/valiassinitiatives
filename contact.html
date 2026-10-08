@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>VALIASS — Contact</title>
+
+<meta name="description"
+      content="Let's grow something. Start a conversation with VALIASS.">
+
+<style>
+
+:root{
+    --cream:#f4efe4;
+    --cream-soft:#ebe3d3;
+
+    --green:#20382c;
+    --green-dark:#101711;
+    --green-deep:#14251c;
+    --green-light:#385744;
+
+    --gold:#d0b46b;
+    --gold-soft:#b89c5d;
+
+    --text:#27342c;
+    --muted:#687067;
+
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:var(--cream);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+#valiass-header,
+#valiass-footer{
+    position:relative;
+    z-index:1000;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.contact-hero{
+
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    background-image:
+        linear-gradient(
+            rgba(10,18,13,.45),
+            rgba(10,18,13,.78)
+        ),
+        url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2200&q=90");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.contact-hero-content{
+
+    width:90%;
+    max-width:950px;
+    margin:auto;
+    padding-top:80px;
+}
+
+.contact-kicker{
+
+    font-size:11px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+
+    color:var(--gold);
+
+    margin-bottom:28px;
+}
+
+.contact-hero h1{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(55px,9vw,120px);
+
+    line-height:.95;
+    letter-spacing:-3px;
+    font-weight:400;
+}
+
+.contact-hero p{
+
+    max-width:620px;
+
+    margin:
+        35px auto 0;
+
+    font-size:16px;
+    line-height:1.9;
+
+    color:rgba(255,255,255,.76);
+}
+
+.hero-line{
+
+    width:80px;
+    height:1px;
+
+    background:var(--gold);
+
+    margin:
+        45px auto 0;
+}
+
+
+/* =====================================
+   COMMON
+===================================== */
+
+.contact-section{
+
+    padding:
+        125px 7%;
+}
+
+.contact-container{
+
+    width:100%;
+    max-width:1150px;
+
+    margin:auto;
+}
+
+.contact-label{
+
+    font-size:10px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    color:var(--gold-soft);
+
+    margin-bottom:20px;
+}
+
+.contact-title{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(40px,5vw,70px);
+
+    line-height:1.08;
+    font-weight:400;
+
+    color:var(--green-dark);
+
+    margin-bottom:30px;
+}
+
+.contact-text{
+
+    max-width:680px;
+
+    font-size:16px;
+    line-height:2;
+
+    color:var(--muted);
+}
+
+.contact-text p + p{
+    margin-top:22px;
+}
+
+
+/* =====================================
+   INVITATION
+===================================== */
+
+.invitation{
+
+    background:var(--cream);
+
+    text-align:center;
+
+    padding:
+        140px 7%;
+}
+
+.invitation-inner{
+
+    max-width:900px;
+    margin:auto;
+}
+
+.invitation .contact-text{
+    margin:auto;
+}
+
+.invitation h2{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(42px,6vw,75px);
+
+    line-height:1.08;
+    font-weight:400;
+
+    color:var(--green-dark);
+}
+
+
+/* =====================================
+   THREE WAYS
+===================================== */
+
+.three-ways{
+    background:#fff;
+}
+
+.three-ways-intro{
+
+    max-width:750px;
+
+    margin-bottom:70px;
+}
+
+.ways-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:2px;
+}
+
+.way-card{
+
+    min-height:350px;
+
+    padding:45px 35px;
+
+    background:var(--cream-soft);
+
+    border:
+        1px solid
+        rgba(32,56,44,.06);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    transition:
+        transform .4s ease,
+        background .4s ease;
+}
+
+.way-card:hover{
+
+    transform:translateY(-7px);
+
+    background:#e4dac5;
+}
+
+.way-number{
+
+    font-family:Georgia,serif;
+
+    font-size:18px;
+
+    color:var(--gold-soft);
+}
+
+.way-card h3{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(30px,4vw,45px);
+
+    font-weight:400;
+
+    color:var(--green-dark);
+}
+
+.way-card p{
+
+    font-size:13px;
+    line-height:1.9;
+
+    color:var(--muted);
+}
+
+
+/* =====================================
+   FORM SECTION
+===================================== */
+
+.form-section{
+
+    background:var(--green-dark);
+
+    color:var(--cream);
+
+    padding:
+        135px 7%;
+}
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        .8fr 1.2fr;
+
+    gap:100px;
+
+    align-items:start;
+}
+
+.form-intro .contact-label{
+    color:var(--gold);
+}
+
+.form-intro h2{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(42px,5vw,68px);
+
+    line-height:1.08;
+    font-weight:400;
+
+    margin-bottom:30px;
+}
+
+.form-intro p{
+
+    max-width:430px;
+
+    font-size:14px;
+    line-height:1.9;
+
+    color:rgba(244,239,228,.60);
+}
+
+
+/* =====================================
+   FORM
+===================================== */
+
+.contact-form{
+    width:100%;
+}
+
+.form-group{
+    margin-bottom:30px;
+}
+
+.form-group label{
+
+    display:block;
+
+    font-size:10px;
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:rgba(244,239,228,.55);
+
+    margin-bottom:10px;
+}
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    border:none;
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.18);
+
+    background:transparent;
+
+    padding:
+        13px 0;
+
+    color:var(--cream);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:
+        border-color .3s ease;
+}
+
+.form-group textarea{
+
+    min-height:120px;
+
+    resize:vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+
+    border-bottom-color:
+        var(--gold);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+
+    color:
+        rgba(244,239,228,.30);
+}
+
+.submit-button{
+
+    margin-top:10px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:
+        16px 28px;
+
+    border:
+        1px solid
+        var(--gold);
+
+    background:transparent;
+
+    color:var(--cream);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size:11px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+}
+
+.submit-button:hover{
+
+    background:var(--gold);
+
+    color:var(--green-dark);
+}
+
+
+/* =====================================
+   DIRECT CONTACT
+===================================== */
+
+.direct-contact{
+
+    background:var(--cream-soft);
+
+    padding:
+        125px 7%;
+}
+
+.direct-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+}
+
+.direct-content{
+    max-width:600px;
+}
+
+.direct-items{
+    margin-top:45px;
+}
+
+.direct-item{
+
+    padding:
+        22px 0;
+
+    border-bottom:
+        1px solid
+        rgba(39,52,44,.12);
+}
+
+.direct-item:first-child{
+
+    border-top:
+        1px solid
+        rgba(39,52,44,.12);
+}
+
+.direct-item span{
+
+    display:block;
+
+    font-size:10px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:var(--gold-soft);
+
+    margin-bottom:8px;
+}
+
+.direct-item a,
+.direct-item p{
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    line-height:1.7;
+}
+
+.direct-item a{
+    transition:.3s ease;
+}
+
+.direct-item a:hover{
+    color:var(--gold-soft);
+}
+
+
+/* =====================================
+   FINAL MESSAGE
+===================================== */
+
+.final-message{
+
+    min-height:75vh;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    background-image:
+        linear-gradient(
+            rgba(16,23,17,.35),
+            rgba(16,23,17,.82)
+        ),
+        url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2200&q=90");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.final-message-inner{
+
+    width:90%;
+    max-width:950px;
+
+    margin:auto;
+}
+
+.final-message .contact-label{
+    color:var(--gold);
+}
+
+.final-message h2{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(45px,7vw,90px);
+
+    line-height:1.05;
+    font-weight:400;
+}
+
+.final-message p{
+
+    max-width:600px;
+
+    margin:
+        30px auto 0;
+
+    font-size:15px;
+    line-height:1.9;
+
+    color:rgba(255,255,255,.68);
+}
+
+
+/* =====================================
+   REVEAL
+===================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:
+        translateY(35px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+.reveal.show{
+
+    opacity:1;
+
+    transform:
+        translateY(0);
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:900px){
+
+    .contact-section{
+        padding:90px 7%;
+    }
+
+    .ways-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+        gap:60px;
+    }
+
+    .direct-grid{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+    }
+
+    .contact-hero,
+    .final-message{
+        background-attachment:scroll;
+    }
+}
+
+
+@media(max-width:600px){
+
+    .contact-hero{
+        min-height:90vh;
+    }
+
+    .contact-hero-content{
+
+        width:86%;
+
+        padding-top:70px;
+    }
+
+    .contact-hero h1{
+        letter-spacing:-1px;
+    }
+
+    .contact-hero p{
+
+        font-size:14px;
+        line-height:1.8;
+    }
+
+    .contact-section{
+        padding:75px 7%;
+    }
+
+    .invitation,
+    .form-section,
+    .direct-contact{
+        padding:95px 7%;
+    }
+
+    .way-card{
+
+        min-height:280px;
+
+        padding:35px 28px;
+    }
+
+    .final-message{
+        min-height:70vh;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     SHARED HEADER
+===================================== -->
+
+<div id="valiass-header"></div>
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="contact-hero">
+
+    <div class="contact-hero-content reveal">
+
+        <div class="contact-kicker">
+            The Next Beginning
+        </div>
+
+        <h1>
+            Let's Grow
+            Something.
+        </h1>
+
+        <p>
+            Some ideas begin with a clear plan.
+            Some begin with a simple conversation.
+            Tell us what's on your mind.
+        </p>
+
+        <div class="hero-line"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     INVITATION
+===================================== -->
+
+<section class="invitation">
+
+    <div class="invitation-inner reveal">
+
+        <div class="contact-label">
+            01 — Start Here
+        </div>
+
+        <h2>
+            Every branch starts
+            with a conversation.
+        </h2>
+
+        <div class="contact-text">
+
+            <p>
+                You don't need to have everything figured out.
+            </p>
+
+            <p>
+                Maybe you have an idea.
+                Maybe you want to collaborate.
+                Maybe you are thinking about building
+                something completely new.
+            </p>
+
+            <p>
+                Start with a conversation.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     THREE WAYS
+===================================== -->
+
+<section class="contact-section three-ways">
+
+    <div class="contact-container">
+
+        <div class="three-ways-intro reveal">
+
+            <div class="contact-label">
+                02 — What Brings You Here?
+            </div>
+
+            <h2 class="contact-title">
+                There are many ways
+                a conversation can begin.
+            </h2>
+
+        </div>
+
+
+        <div class="ways-grid">
+
+
+            <div class="way-card reveal">
+
+                <div class="way-number">
+                    01
+                </div>
+
+                <h3>
+                    Have an Idea?
+                </h3>
+
+                <p>
+                    Tell us what you are thinking.
+                    It can be a business idea,
+                    creative concept or something
+                    that is still taking shape.
+                </p>
+
+            </div>
+
+
+            <div class="way-card reveal">
+
+                <div class="way-number">
+                    02
+                </div>
+
+                <h3>
+                    Want to Collaborate?
+                </h3>
+
+                <p>
+                    Good ideas become better when
+                    different perspectives come together.
+                    Let's explore what we can create.
+                </p>
+
+            </div>
+
+
+            <div class="way-card reveal">
+
+                <div class="way-number">
+                    03
+                </div>
+
+                <h3>
+                    Build a New Branch?
+                </h3>
+
+                <p>
+                    Maybe something new belongs
+                    on the VALIASS tree.
+                    Let's talk about where it could grow.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FORM
+===================================== -->
+
+<section class="form-section">
+
+    <div class="contact-container form-grid">
+
+
+        <div class="form-intro reveal">
+
+            <div class="contact-label">
+                03 — Your Idea
+            </div>
+
+            <h2>
+                Tell us
+                what's growing.
+            </h2>
+
+            <p>
+                Keep it simple.
+                A name, a way to reach you,
+                and a few words about what
+                you have in mind is enough
+                to start the conversation.
+            </p>
+
+        </div>
+
+
+        <form
+            class="contact-form reveal"
+            action="#"
+            method="POST"
+        >
+
+            <div class="form-group">
+
+                <label for="name">
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phone">
+                    Phone
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Your phone number"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    Your Idea
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Tell us a little about what you're thinking..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="submit-button"
+            >
+
+                Start A Conversation
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     DIRECT CONTACT
+===================================== -->
+
+<section class="direct-contact">
+
+    <div class="contact-container direct-grid">
+
+
+        <div class="direct-content reveal">
+
+            <div class="contact-label">
+                04 — Direct
+            </div>
+
+            <h2 class="contact-title">
+                Prefer a simple
+                conversation?
+            </h2>
+
+            <div class="contact-text">
+
+                <p>
+                    You can reach us directly.
+                    Sometimes the best beginning
+                    is simply saying hello.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="direct-items reveal">
+
+
+            <div class="direct-item">
+
+                <span>
+                    Email
+                </span>
+
+                <a href="mailto:team.valiass@gmail.com">
+                    team.valiass@gmail.com
+                </a>
+
+            </div>
+
+
+            <div class="direct-item">
+
+                <span>
+                    Phone
+                </span>
+
+                <a href="tel:+918985361991">
+                    +91 89853 61991
+                </a>
+
+            </div>
+
+
+            <div class="direct-item">
+
+                <span>
+                    WhatsApp
+                </span>
+
+                <a
+                    href="https://wa.me/918985361991"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    +91 89853 61991
+                </a>
+
+            </div>
+
+
+            <div class="direct-item">
+
+                <span>
+                    Alternate
+                </span>
+
+                <a href="tel:+919133140148">
+                    +91 91331 40148
+                </a>
+
+            </div>
+
+
+            <div class="direct-item">
+
+                <span>
+                    Based In
+                </span>
+
+                <p>
+                    Ippanapadu,Mandapeta(m), East godavari(D),Andhra Pradesh, India - 533340
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FINAL MESSAGE
+===================================== -->
+
+<section class="final-message">
+
+    <div class="final-message-inner reveal">
+
+        <div class="contact-label">
+            VALIASS
+        </div>
+
+        <h2>
+            One conversation
+            can start a new branch.
+        </h2>
+
+        <p>
+            One origin.
+            Strong roots.
+            Many possibilities.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     SHARED FOOTER
+===================================== -->
+
+<div id="valiass-footer"></div>
+
+
+<!-- =====================================
+     COMPONENT LOADER
+===================================== -->
+
+<script>
+
+async function loadComponent(
+    elementId,
+    componentPath
+){
+
+    try{
+
+        const response =
+            await fetch(componentPath);
+
+        if(!response.ok){
+
+            throw new Error(
+                `Could not load ${componentPath}`
+            );
+
+        }
+
+        const html =
+            await response.text();
+
+        document.getElementById(
+            elementId
+        ).innerHTML = html;
+
+    }
+
+    catch(error){
+
+        console.error(
+            "VALIASS component error:",
+            error
+        );
+
+    }
+
+}
+
+
+loadComponent(
+    "valiass-header",
+    "components/header.html"
+);
+
+
+loadComponent(
+    "valiass-footer",
+    "components/footer.html"
+);
+
+
+/* =====================================
+   SCROLL REVEAL
+===================================== */
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+
+const revealObserver =
+    new IntersectionObserver(
+
+        (entries) => {
+
+            entries.forEach(
+                (entry) => {
+
+                    if(
+                        entry.isIntersecting
+                    ){
+
+                        entry.target.classList.add(
+                            "show"
+                        );
+
+                        revealObserver.unobserve(
+                            entry.target
+                        );
+
+                    }
+
+                }
+            );
+
+        },
+
+        {
+            threshold:0.12
+        }
+
+    );
+
+
+revealElements.forEach(
+    (element) => {
+
+        revealObserver.observe(
+            element
+        );
+
+    }
+);
+
+</script>
+
+
+</body>
+</html>

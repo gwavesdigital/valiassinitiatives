@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Branches — VALIASS</title>
+
+<meta name="description"
+content="The growing initiatives of VALIASS — each branch carrying the same roots, values and five creative forces.">
+
+<style>
+
+:root{
+    --milky:#fbfaf6;
+    --milky-soft:#f5f3ec;
+    --ivory:#eee9dc;
+
+    --green:#20382c;
+    --green-dark:#101711;
+    --green-deep:#14251c;
+    --green-light:#385744;
+
+    --gold:#d0b46b;
+    --gold-soft:#b89c5d;
+
+    --text:#26332b;
+    --muted:#697168;
+
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--milky);
+    color:var(--text);
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.7;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+.container{
+    width:min(1180px,90%);
+    margin:auto;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.branches-hero{
+    min-height:92vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10,18,13,.94) 0%,
+            rgba(10,18,13,.75) 42%,
+            rgba(10,18,13,.28) 72%,
+            rgba(10,18,13,.10) 100%
+        ),
+        url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2200&q=85")
+        center/cover no-repeat;
+}
+
+.hero-content{
+    width:min(760px,90%);
+    margin-left:max(5%,calc((100vw - 1180px)/2));
+    color:var(--white);
+    padding:120px 0 100px;
+}
+
+.hero-kicker{
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:12px;
+    margin-bottom:24px;
+}
+
+.hero-content h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(54px,8vw,105px);
+    line-height:.95;
+    font-weight:400;
+    letter-spacing:-3px;
+    margin-bottom:28px;
+}
+
+.hero-content h1 span{
+    color:var(--gold);
+}
+
+.hero-content p{
+    max-width:620px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(20px,2.2vw,28px);
+    line-height:1.5;
+    color:#eee9dc;
+}
+
+.hero-line{
+    width:90px;
+    height:1px;
+    background:var(--gold);
+    margin-top:35px;
+}
+
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+.section{
+    padding:120px 0;
+}
+
+.section-kicker{
+    color:var(--gold-soft);
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:11px;
+    margin-bottom:20px;
+}
+
+.section-title{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(40px,5vw,68px);
+    line-height:1.05;
+    font-weight:400;
+    color:var(--green-dark);
+    letter-spacing:-1.5px;
+}
+
+.section-intro{
+    max-width:720px;
+    margin-top:28px;
+    color:var(--muted);
+    font-size:17px;
+    line-height:1.9;
+}
+
+
+/* =========================================================
+   BRANCH PHILOSOPHY
+========================================================= */
+
+.branch-philosophy{
+    background:var(--milky);
+}
+
+.philosophy-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:90px;
+    align-items:center;
+}
+
+.philosophy-copy p{
+    color:var(--muted);
+    font-size:17px;
+    line-height:1.95;
+    margin-top:25px;
+}
+
+.philosophy-visual{
+    min-height:520px;
+    position:relative;
+    overflow:hidden;
+}
+
+.philosophy-visual img{
+    height:520px;
+    object-fit:cover;
+}
+
+.philosophy-overlay{
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(
+            180deg,
+            transparent 35%,
+            rgba(16,23,17,.72)
+        );
+}
+
+.philosophy-quote{
+    position:absolute;
+    left:40px;
+    right:40px;
+    bottom:35px;
+    color:#fff;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:30px;
+    line-height:1.35;
+}
+
+
+/* =========================================================
+   PANCHA BHUTHALU INTRO
+========================================================= */
+
+.elements-intro{
+    background:var(--green-dark);
+    color:#fff;
+    text-align:center;
+}
+
+.elements-intro .section-kicker{
+    color:var(--gold);
+}
+
+.elements-intro .section-title{
+    color:#f5f0e4;
+}
+
+.elements-intro .section-intro{
+    margin-left:auto;
+    margin-right:auto;
+    color:#bfc8bf;
+}
+
+.five-line{
+    width:90px;
+    height:1px;
+    background:var(--gold);
+    margin:35px auto 0;
+}
+
+
+/* =========================================================
+   FIVE FORCES
+========================================================= */
+
+.forces{
+    background:var(--milky-soft);
+}
+
+.forces-heading{
+    text-align:center;
+    margin-bottom:65px;
+}
+
+.forces-heading .section-intro{
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.forces-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:14px;
+}
+
+.force-card{
+    min-height:470px;
+    position:relative;
+    overflow:hidden;
+    background:#17231b;
+}
+
+.force-card img{
+    position:absolute;
+    inset:0;
+    height:100%;
+    object-fit:cover;
+    transition:transform .7s ease;
+}
+
+.force-card:hover img{
+    transform:scale(1.05);
+}
+
+.force-card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0,0,0,.03) 25%,
+            rgba(0,0,0,.82) 100%
+        );
+}
+
+.force-content{
+    position:absolute;
+    z-index:2;
+    left:25px;
+    right:25px;
+    bottom:25px;
+    color:#fff;
+}
+
+.force-number{
+    color:var(--gold);
+    font-size:11px;
+    letter-spacing:3px;
+    margin-bottom:8px;
+}
+
+.force-content h3{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:32px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.force-content p{
+    font-size:13px;
+    line-height:1.65;
+    color:#d7ddd7;
+}
+
+
+/* =========================================================
+   FIVE FORCES MESSAGE
+========================================================= */
+
+.five-message{
+    padding:140px 0;
+    background:#fff;
+    text-align:center;
+}
+
+.five-message h2{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(42px,6vw,76px);
+    font-weight:400;
+    line-height:1.05;
+    color:var(--green-dark);
+}
+
+.five-message h2 span{
+    color:var(--gold-soft);
+}
+
+.five-message p{
+    max-width:680px;
+    margin:30px auto 0;
+    color:var(--muted);
+    font-size:17px;
+    line-height:1.9;
+}
+
+
+/* =========================================================
+   SHARED DNA
+========================================================= */
+
+.shared-dna{
+    background:var(--green-deep);
+    color:#fff;
+}
+
+.shared-dna .section-title{
+    color:#f5f0e4;
+}
+
+.dna-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+.dna-copy p{
+    color:#c5cec7;
+    font-size:17px;
+    line-height:1.95;
+    margin-top:25px;
+}
+
+.dna-list{
+    border-top:1px solid rgba(208,180,107,.35);
+}
+
+.dna-item{
+    display:flex;
+    align-items:flex-start;
+    gap:25px;
+    padding:25px 0;
+    border-bottom:1px solid rgba(208,180,107,.2);
+}
+
+.dna-item span{
+    color:var(--gold);
+    font-size:12px;
+    letter-spacing:2px;
+    min-width:35px;
+}
+
+.dna-item strong{
+    color:#f5f0e4;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:22px;
+    font-weight:400;
+}
+
+
+/* =========================================================
+   TREE JOURNEY
+========================================================= */
+
+.tree-journey{
+    background:var(--milky);
+}
+
+.journey{
+    margin-top:70px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    position:relative;
+}
+
+.journey::before{
+    content:"";
+    position:absolute;
+    top:23px;
+    left:10%;
+    right:10%;
+    height:1px;
+    background:#d8ccb0;
+}
+
+.journey-step{
+    position:relative;
+    text-align:center;
+    z-index:1;
+}
+
+.journey-dot{
+    width:47px;
+    height:47px;
+    margin:auto;
+    border-radius:50%;
+    border:1px solid var(--gold);
+    background:var(--milky);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--gold-soft);
+    font-family:Georgia,"Times New Roman",serif;
+}
+
+.journey-step h3{
+    margin-top:22px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:22px;
+    color:var(--green);
+}
+
+.journey-step p{
+    margin:10px auto 0;
+    max-width:150px;
+    color:var(--muted);
+    font-size:13px;
+}
+
+
+/* =========================================================
+   EVERY BRANCH CARRIES FIVE
+========================================================= */
+
+.branch-wheel{
+    background:var(--milky-soft);
+    text-align:center;
+}
+
+.wheel{
+    width:min(500px,90vw);
+    height:min(500px,90vw);
+    margin:70px auto 0;
+    border:1px solid #d4c79f;
+    border-radius:50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.wheel::before{
+    content:"";
+    position:absolute;
+    width:65%;
+    height:65%;
+    border:1px solid rgba(208,180,107,.45);
+    border-radius:50%;
+}
+
+.wheel-center{
+    position:relative;
+    z-index:2;
+    width:145px;
+    height:145px;
+    border-radius:50%;
+    background:var(--green-dark);
+    color:#f5f0e4;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:20px;
+}
+
+.wheel-label{
+    position:absolute;
+    width:95px;
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--green);
+    font-size:18px;
+}
+
+.wheel-label small{
+    display:block;
+    font-family:Arial,Helvetica,sans-serif;
+    color:var(--muted);
+    font-size:10px;
+    letter-spacing:1px;
+    margin-top:4px;
+}
+
+.wheel-earth{
+    top:18px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.wheel-water{
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+.wheel-fire{
+    bottom:35px;
+    right:80px;
+}
+
+.wheel-air{
+    bottom:35px;
+    left:80px;
+}
+
+.wheel-space{
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+
+/* =========================================================
+   GWAVES
+========================================================= */
+
+.gwaves{
+    background:var(--green-dark);
+    color:#fff;
+    overflow:hidden;
+}
+
+.gwaves-inner{
+    width:min(1180px,90%);
+    margin:auto;
+}
+
+.gwaves-kicker{
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:25px;
+}
+
+.gwaves-title{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(55px,9vw,110px);
+    line-height:.9;
+    font-weight:400;
+    color:#f5f0e4;
+    letter-spacing:-4px;
+}
+
+.gwaves-title span{
+    color:var(--gold);
+}
+
+.gwaves-subtitle{
+    margin-top:28px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(24px,3vw,38px);
+    line-height:1.3;
+    color:#e8e2d4;
+    max-width:800px;
+}
+
+.gwaves-subtitle strong{
+    color:var(--gold);
+    font-weight:400;
+}
+
+.gwaves-story{
+    margin-top:90px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:start;
+}
+
+.gwaves-image{
+    min-height:650px;
+    position:relative;
+    overflow:hidden;
+}
+
+.gwaves-image img{
+    height:650px;
+    object-fit:cover;
+}
+
+.gwaves-image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0,0,0,.05),
+            rgba(0,0,0,.55)
+        );
+}
+
+.gwaves-image-caption{
+    position:absolute;
+    z-index:2;
+    left:30px;
+    bottom:30px;
+    color:#fff;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:25px;
+    line-height:1.35;
+    max-width:380px;
+}
+
+.gwaves-copy{
+    padding-top:15px;
+}
+
+.gwaves-copy h3{
+    color:var(--gold);
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:34px;
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+.gwaves-copy p{
+    color:#c7cec8;
+    font-size:17px;
+    line-height:1.95;
+    margin-bottom:25px;
+}
+
+.gwaves-copy p strong{
+    color:#f1eadc;
+    font-weight:500;
+}
+
+.gwaves-flow{
+    margin-top:65px;
+    border-top:1px solid rgba(208,180,107,.35);
+    border-bottom:1px solid rgba(208,180,107,.35);
+    padding:30px 0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.gwaves-flow span{
+    color:#eee8dc;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:17px;
+}
+
+.gwaves-flow i{
+    color:var(--gold);
+    font-style:normal;
+}
+
+.gwaves-signature{
+    margin-top:75px;
+    text-align:center;
+    padding-bottom:20px;
+}
+
+.gwaves-signature p{
+    color:#aeb8b0;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:10px;
+    margin-bottom:15px;
+}
+
+.gwaves-signature h3{
+    color:#f5f0e4;
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:clamp(32px,4vw,55px);
+}
+
+
+/* =========================================================
+   EXPLORE GWAVES
+========================================================= */
+
+.explore-gwaves{
+    background:var(--milky);
+    text-align:center;
+    padding:130px 0;
+}
+
+.explore-gwaves-inner{
+    max-width:760px;
+    margin:auto;
+}
+
+.explore-gwaves .section-kicker{
+    color:var(--gold-soft);
+}
+
+.explore-gwaves .section-title{
+    margin-bottom:25px;
+}
+
+.explore-gwaves p{
+    max-width:650px;
+    margin:0 auto;
+    color:var(--muted);
+    font-size:17px;
+    line-height:1.9;
+}
+
+.explore-gwaves-button{
+    display:inline-block;
+    margin-top:38px;
+    padding:15px 30px;
+    border:1px solid var(--gold-soft);
+    color:var(--green);
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    transition:all .3s ease;
+}
+
+.explore-gwaves-button:hover{
+    background:var(--green-dark);
+    border-color:var(--green-dark);
+    color:#f5f0e4;
+}
+
+
+/* =========================================================
+   FUTURE BRANCHES
+========================================================= */
+
+.future{
+    background:var(--milky-soft);
+}
+
+.future-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.future-card{
+    min-height:270px;
+    border:1px solid #ded8c9;
+    padding:40px;
+    background:#fbfaf6;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.future-number{
+    color:var(--gold-soft);
+    letter-spacing:3px;
+    font-size:11px;
+}
+
+.future-card h3{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:31px;
+    font-weight:400;
+    color:var(--green);
+}
+
+.future-card p{
+    color:var(--muted);
+    font-size:14px;
+}
+
+
+/* =========================================================
+   CLOSING
+========================================================= */
+
+.branches-closing{
+    min-height:620px;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+
+    background:
+        linear-gradient(
+            rgba(15,25,18,.83),
+            rgba(15,25,18,.83)
+        ),
+        url("https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=2200&q=85")
+        center/cover no-repeat;
+}
+
+.closing-content{
+    width:min(850px,90%);
+    margin:auto;
+}
+
+.closing-content .section-kicker{
+    color:var(--gold);
+}
+
+.closing-content h2{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(44px,6vw,76px);
+    line-height:1.05;
+    font-weight:400;
+    margin-bottom:28px;
+}
+
+.closing-content p{
+    color:#d0d7d1;
+    font-size:17px;
+    max-width:650px;
+    margin:auto;
+    line-height:1.9;
+}
+
+.closing-button{
+    display:inline-block;
+    margin-top:38px;
+    padding:15px 28px;
+    border:1px solid var(--gold);
+    color:#f5f0e4;
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    transition:all .3s ease;
+}
+
+.closing-button:hover{
+    background:var(--gold);
+    color:var(--green-dark);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1000px){
+
+    .forces-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .force-card:last-child{
+        grid-column:1/-1;
+    }
+
+    .philosophy-grid,
+    .dna-grid,
+    .gwaves-story{
+        grid-template-columns:1fr;
+    }
+
+    .philosophy-visual,
+    .philosophy-visual img{
+        min-height:450px;
+        height:450px;
+    }
+
+    .gwaves-image,
+    .gwaves-image img{
+        min-height:500px;
+        height:500px;
+    }
+
+    .journey{
+        grid-template-columns:1fr;
+        gap:45px;
+    }
+
+    .journey::before{
+        display:none;
+    }
+
+    .journey-dot{
+        background:var(--milky);
+    }
+}
+
+
+@media(max-width:700px){
+
+    .section{
+        padding:85px 0;
+    }
+
+    .branches-hero{
+        min-height:80vh;
+    }
+
+    .hero-content{
+        padding:100px 0 70px;
+        margin-left:5%;
+    }
+
+    .hero-content h1{
+        letter-spacing:-2px;
+    }
+
+    .philosophy-grid,
+    .dna-grid{
+        gap:45px;
+    }
+
+    .forces-grid{
+        grid-template-columns:1fr;
+    }
+
+    .force-card:last-child{
+        grid-column:auto;
+    }
+
+    .force-card{
+        min-height:420px;
+    }
+
+    .wheel{
+        width:320px;
+        height:320px;
+    }
+
+    .wheel-center{
+        width:105px;
+        height:105px;
+        font-size:15px;
+    }
+
+    .wheel-label{
+        font-size:14px;
+        width:70px;
+    }
+
+    .wheel-earth{
+        top:8px;
+    }
+
+    .wheel-water{
+        right:5px;
+    }
+
+    .wheel-space{
+        left:5px;
+    }
+
+    .wheel-fire{
+        right:40px;
+        bottom:18px;
+    }
+
+    .wheel-air{
+        left:40px;
+        bottom:18px;
+    }
+
+    .gwaves-title{
+        letter-spacing:-2px;
+    }
+
+    .gwaves-flow{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:12px;
+    }
+
+    .future-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     SHARED HEADER
+========================================================= -->
+
+<div id="site-header"></div>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="branches-hero">
+
+    <div class="hero-content">
+
+        <div class="hero-kicker">
+            VALIASS / BRANCHES
+        </div>
+
+        <h1>
+            Many branches.<br>
+            <span>One spirit.</span>
+        </h1>
+
+        <p>
+            Every possibility grows from the same roots,
+            carries the same values, and finds its own direction.
+        </p>
+
+        <div class="hero-line"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BRANCH PHILOSOPHY
+========================================================= -->
+
+<section class="section branch-philosophy">
+
+    <div class="container philosophy-grid">
+
+        <div class="philosophy-copy">
+
+            <div class="section-kicker">
+                The Branches
+            </div>
+
+            <h2 class="section-title">
+                One tree.<br>
+                Many directions.
+            </h2>
+
+            <p>
+                A tree does not grow one branch and stop.
+                It grows according to its environment, its strength,
+                its journey and the space around it.
+            </p>
+
+            <p>
+                VALIASS grows in the same way.
+                Every branch can have its own identity,
+                purpose and direction — while remaining connected
+                to the same origin.
+            </p>
+
+            <p>
+                Different branches.
+                Different possibilities.
+                One living system.
+            </p>
+
+        </div>
+
+        <div class="philosophy-visual">
+
+            <img
+                src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1400&q=85"
+                alt="Tree branches">
+
+            <div class="philosophy-overlay"></div>
+
+            <div class="philosophy-quote">
+                “A strong tree gives every branch
+                the freedom to find its own direction.”
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PANCHA BHUTHALU INTRO
+========================================================= -->
+
+<section class="section elements-intro">
+
+    <div class="container">
+
+        <div class="section-kicker">
+            The Common Force
+        </div>
+
+        <h2 class="section-title">
+            Five forces.<br>
+            One creative spirit.
+        </h2>
+
+        <p class="section-intro">
+            Every VALIASS branch carries the same five forces within it.
+            They are not separate branches. They are the common DNA
+            that shapes how we think, create and move forward.
+        </p>
+
+        <div class="five-line"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PANCHA BHUTHALU
+========================================================= -->
+
+<section class="section forces">
+
+    <div class="container">
+
+        <div class="forces-heading">
+
+            <div class="section-kicker">
+                Pancha Bhuthalu
+            </div>
+
+            <h2 class="section-title">
+                The five forces within every branch.
+            </h2>
+
+            <p class="section-intro">
+                Earth gives us foundation. Water gives us movement.
+                Fire gives us energy. Air gives us freedom.
+                Space gives us possibility.
+            </p>
+
+        </div>
+
+
+        <div class="forces-grid">
+
+
+            <article class="force-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85"
+                    alt="Earth">
+
+                <div class="force-content">
+
+                    <div class="force-number">
+                        01 / EARTH
+                    </div>
+
+                    <h3>Foundation</h3>
+
+                    <p>
+                        Roots, values, responsibility and the strength
+                        to build something that lasts.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="force-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85"
+                    alt="Water">
+
+                <div class="force-content">
+
+                    <div class="force-number">
+                        02 / WATER
+                    </div>
+
+                    <h3>Movement</h3>
+
+                    <p>
+                        Flow, adaptability and the ability to keep
+                        moving through changing circumstances.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 FIRE — UPDATED IMAGE
+            ================================================== -->
+
+            <article class="force-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1636552162761-2a55404cd053?auto=format&fit=crop&fm=jpg&q=85&w=1000"
+                    alt="Fire">
+
+                <div class="force-content">
+
+                    <div class="force-number">
+                        03 / FIRE
+                    </div>
+
+                    <h3>Energy</h3>
+
+                    <p>
+                        Passion, courage, ambition and the energy
+                        required to turn possibility into action.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="force-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=85"
+                    alt="Air">
+
+                <div class="force-content">
+
+                    <div class="force-number">
+                        04 / AIR
+                    </div>
+
+                    <h3>Freedom</h3>
+
+                    <p>
+                        Ideas, imagination and the freedom to look
+                        beyond what already exists.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="force-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=1000&q=85"
+                    alt="Space">
+
+                <div class="force-content">
+
+                    <div class="force-number">
+                        05 / SPACE
+                    </div>
+
+                    <h3>Possibility</h3>
+
+                    <p>
+                        The room to imagine, experiment, connect
+                        and create something completely new.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FIVE FORCES MESSAGE
+========================================================= -->
+
+<section class="five-message">
+
+    <div class="container">
+
+        <h2>
+            Five forces.<br>
+            <span>One creative spirit.</span>
+        </h2>
+
+        <p>
+            Every initiative may look different on the outside.
+            But underneath, the same forces continue to shape
+            the way we think, create and grow.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SHARED DNA
+========================================================= -->
+
+<section class="section shared-dna">
+
+    <div class="container dna-grid">
+
+        <div class="dna-copy">
+
+            <div class="section-kicker">
+                Shared DNA
+            </div>
+
+            <h2 class="section-title">
+                Different branches.<br>
+                Same roots.
+            </h2>
+
+            <p>
+                A branch can become a business, a creative platform,
+                a media idea, a product, a service or something
+                that does not exist yet.
+            </p>
+
+            <p>
+                Its identity can change.
+                Its audience can change.
+                Its direction can change.
+                But the foundation remains connected.
+            </p>
+
+        </div>
+
+
+        <div class="dna-list">
+
+            <div class="dna-item">
+                <span>01</span>
+                <strong>Think from the roots.</strong>
+            </div>
+
+            <div class="dna-item">
+                <span>02</span>
+                <strong>Move with purpose.</strong>
+            </div>
+
+            <div class="dna-item">
+                <span>03</span>
+                <strong>Create with courage.</strong>
+            </div>
+
+            <div class="dna-item">
+                <span>04</span>
+                <strong>Stay open to possibility.</strong>
+            </div>
+
+            <div class="dna-item">
+                <span>05</span>
+                <strong>Keep growing.</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TREE JOURNEY
+========================================================= -->
+
+<section class="section tree-journey">
+
+    <div class="container">
+
+        <div class="section-kicker">
+            The Journey
+        </div>
+
+        <h2 class="section-title">
+            From roots to possibilities.
+        </h2>
+
+        <p class="section-intro">
+            Every branch begins somewhere.
+            Every idea takes a journey before it becomes something real.
+        </p>
+
+
+        <div class="journey">
+
+            <div class="journey-step">
+
+                <div class="journey-dot">
+                    01
+                </div>
+
+                <h3>Roots</h3>
+
+                <p>
+                    Values and origin
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-dot">
+                    02
+                </div>
+
+                <h3>Thought</h3>
+
+                <p>
+                    A possibility begins
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-dot">
+                    03
+                </div>
+
+                <h3>Idea</h3>
+
+                <p>
+                    A direction takes shape
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-dot">
+                    04
+                </div>
+
+                <h3>Action</h3>
+
+                <p>
+                    The idea starts moving
+                </p>
+
+            </div>
+
+
+            <div class="journey-step">
+
+                <div class="journey-dot">
+                    05
+                </div>
+
+                <h3>Branch</h3>
+
+                <p>
+                    A new possibility grows
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     EVERY BRANCH CARRIES ALL FIVE
+========================================================= -->
+
+<section class="section branch-wheel">
+
+    <div class="container">
+
+        <div class="section-kicker">
+            The VALIASS Principle
+        </div>
+
+        <h2 class="section-title">
+            Every branch carries all five.
+        </h2>
+
+        <p class="section-intro">
+            The forces don't belong to individual initiatives.
+            They live within every initiative.
+        </p>
+
+
+        <div class="wheel">
+
+            <div class="wheel-center">
+                EVERY<br>
+                BRANCH
+            </div>
+
+            <div class="wheel-label wheel-earth">
+                Earth
+                <small>ROOTS</small>
+            </div>
+
+            <div class="wheel-label wheel-water">
+                Water
+                <small>FLOW</small>
+            </div>
+
+            <div class="wheel-label wheel-fire">
+                Fire
+                <small>ENERGY</small>
+            </div>
+
+            <div class="wheel-label wheel-air">
+                Air
+                <small>IDEAS</small>
+            </div>
+
+            <div class="wheel-label wheel-space">
+                Space
+                <small>POSSIBILITY</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     GWAVES
+========================================================= -->
+
+<section class="section gwaves">
+
+    <div class="gwaves-inner">
+
+        <div class="gwaves-kicker">
+            BRANCH 01 / CREATIVE MOVEMENT
+        </div>
+
+        <h2 class="gwaves-title">
+            G<span>W</span>AVES
+        </h2>
+
+        <div class="gwaves-subtitle">
+            <strong>Ideas that flow.</strong><br>
+            Like the Godavari waves.<br>
+            Towards the Sea of Innovation.
+        </div>
+
+
+        <div class="gwaves-story">
+
+
+            <div class="gwaves-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1400&q=85"
+                    alt="River flowing through nature">
+
+                <div class="gwaves-image-caption">
+                    From the roots of the Godavari
+                    to the waves of ideas.
+                </div>
+
+            </div>
+
+
+            <div class="gwaves-copy">
+
+                <h3>
+                    Where ideas flow like the Godavari.
+                </h3>
+
+                <p>
+                    GWAVES is inspired by the way the Godavari flows.
+                </p>
+
+                <p>
+                    It begins from its roots, gathers strength through
+                    its journey, touches many lives, takes different
+                    turns, and keeps moving forward.
+                </p>
+
+                <p>
+                    In the same way, an idea should never remain still.
+                </p>
+
+                <p>
+                    An idea can begin as a thought.
+                    It can gather people, energy and creativity.
+                    It can become a story, a brand, a product
+                    or an experience.
+                </p>
+
+                <p>
+                    And just like the Godavari keeps flowing towards
+                    the sea, our ideas keep moving towards something
+                    bigger — <strong>the Sea of Innovation.</strong>
+                </p>
+
+                <p>
+                    <strong>GWAVES is that movement.</strong>
+                </p>
+
+                <p>
+                    A creative space where ideas flow,
+                    evolve and move forward.
+                </p>
+
+
+                <div class="gwaves-flow">
+
+                    <span>ROOTS</span>
+                    <i>→</i>
+
+                    <span>FLOW</span>
+                    <i>→</i>
+
+                    <span>WAVES</span>
+                    <i>→</i>
+
+                    <span>INNOVATION</span>
+                    <i>→</i>
+
+                    <span>SEA</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="gwaves-signature">
+
+            <p>
+                The GWAVES philosophy
+            </p>
+
+            <h3>
+                From the roots of the Godavari<br>
+                to the waves of ideas<br>
+                towards the Sea of Innovation.
+            </h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     EXPLORE GWAVES
+========================================================= -->
+
+<section class="section explore-gwaves">
+
+    <div class="container">
+
+        <div class="explore-gwaves-inner">
+
+            <div class="section-kicker">
+                EXPLORE THE BRANCH
+            </div>
+
+            <h2 class="section-title">
+                Follow the flow.
+            </h2>
+
+            <p>
+                GWAVES is where ideas begin to move —
+                from thoughts and stories to creative possibilities
+                and the Sea of Innovation.
+            </p>
+
+            <a
+                href="branches/gwaves/index.html"
+                class="explore-gwaves-button">
+                Explore GWAVES →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FUTURE BRANCHES
+========================================================= -->
+
+<section class="section future">
+
+    <div class="container">
+
+        <div class="section-kicker">
+            The Tree Is Still Growing
+        </div>
+
+        <h2 class="section-title">
+            More branches will come.
+        </h2>
+
+        <p class="section-intro">
+            Some ideas already have a direction.
+            Some are still taking shape.
+            And some haven't been imagined yet.
+        </p>
+
+
+        <div class="future-grid">
+
+
+            <article class="future-card">
+
+                <div class="future-number">
+                    BRANCH 02
+                </div>
+
+                <h3>
+                    Coming Soon
+                </h3>
+
+                <p>
+                    A new possibility waiting to take shape.
+                </p>
+
+            </article>
+
+
+            <article class="future-card">
+
+                <div class="future-number">
+                    BRANCH 03
+                </div>
+
+                <h3>
+                    Coming Soon
+                </h3>
+
+                <p>
+                    Another direction growing from the same roots.
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CLOSING
+========================================================= -->
+
+<section class="branches-closing">
+
+    <div class="closing-content">
+
+        <div class="section-kicker">
+            VALIASS
+        </div>
+
+        <h2>
+            Every branch carries<br>
+            the same spirit.
+        </h2>
+
+        <p>
+            Different ideas may take different paths.
+            But every possibility begins from the same origin,
+            grows through the same values, and moves toward
+            something bigger.
+        </p>
+
+        <a
+            href="contact.html"
+            class="closing-button">
+            Start A Conversation →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SHARED FOOTER
+========================================================= -->
+
+<div id="site-footer"></div>
+
+
+<!-- =========================================================
+     LOAD HEADER / FOOTER
+========================================================= -->
+
+<script>
+
+fetch("components/header.html")
+.then(response => response.text())
+.then(data => {
+
+    document.getElementById("site-header").innerHTML = data;
+
+    const currentPath =
+        window.location.pathname
+        .toLowerCase()
+        .replace(/\\/g,"/");
+
+    const navLinks =
+        document.querySelectorAll(".valiass-nav > a[data-page]");
+
+    navLinks.forEach(function(link){
+
+        const page =
+            link.getAttribute("data-page").toLowerCase();
+
+        const currentFile =
+            currentPath.split("/").pop();
+
+        if(
+            (currentFile === "" || currentFile === "index.html") &&
+            page === "index.html"
+        ){
+
+            if(!currentPath.includes("/branches/gwaves/")){
+                link.classList.add("active");
+            }
+
+        }
+
+        else if(currentFile === page){
+
+            link.classList.add("active");
+
+        }
+
+    });
+
+
+    const branchesMenu =
+        document.querySelector(".branches-menu");
+
+    const branchesTrigger =
+        document.querySelector(".nav-dropdown-trigger");
+
+    const branchLinks =
+        document.querySelectorAll("[data-branch-page]");
+
+    let insideBranches = false;
+
+    if(currentPath.endsWith("/branches.html")){
+        insideBranches = true;
+    }
+
+    if(currentPath.includes("/branches/")){
+        insideBranches = true;
+    }
+
+    if(insideBranches && branchesTrigger){
+
+        branchesTrigger.classList.add("active");
+
+    }
+
+
+    branchLinks.forEach(function(link){
+
+        const branchPage =
+            link
+            .getAttribute("data-branch-page")
+            .toLowerCase();
+
+        if(currentPath.endsWith(branchPage)){
+
+            link.classList.add("active");
+
+        }
+
+    });
+
+
+    if(branchesTrigger){
+
+        branchesTrigger.addEventListener(
+            "click",
+            function(event){
+
+                if(window.innerWidth <= 800){
+
+                    event.preventDefault();
+
+                    const isOpen =
+                        branchesMenu &&
+                        branchesMenu.classList.contains("open");
+
+                    if(branchesMenu){
+
+                        branchesMenu.classList.toggle(
+                            "open",
+                            !isOpen
+                        );
+
+                    }
+
+                    branchesTrigger.setAttribute(
+                        "aria-expanded",
+                        String(!isOpen)
+                    );
+
+                }
+
+            }
+        );
+
+    }
+
+
+    document.addEventListener(
+        "click",
+        function(event){
+
+            if(
+                window.innerWidth <= 800 &&
+                branchesMenu &&
+                !branchesMenu.contains(event.target)
+            ){
+
+                branchesMenu.classList.remove("open");
+
+                if(branchesTrigger){
+
+                    branchesTrigger.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+
+                }
+
+            }
+
+        }
+    );
+
+});
+
+
+fetch("components/footer.html")
+.then(response => response.text())
+.then(data => {
+
+    document.getElementById("site-footer").innerHTML = data;
+
+});
+
+</script>
+
+</body>
+</html>

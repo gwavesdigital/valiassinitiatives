@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>VALIASS — Vision</title>
+
+<meta name="description"
+      content="The vision of VALIASS — create, explore, learn and grow.">
+
+<style>
+
+:root{
+    --cream:#f4efe4;
+    --cream-soft:#ebe3d3;
+
+    --green:#20382c;
+    --green-dark:#101711;
+    --green-deep:#14251c;
+    --green-light:#385744;
+
+    --gold:#d0b46b;
+    --gold-soft:#b89c5d;
+
+    --text:#27342c;
+    --muted:#687067;
+
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+a{
+    text-decoration:none;
+}
+
+#valiass-header,
+#valiass-footer{
+    position:relative;
+    z-index:1000;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.vision-hero{
+
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+    color:white;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(10,18,13,.78),
+            rgba(10,18,13,.35),
+            rgba(10,18,13,.70)
+        ),
+        url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=2200&q=90");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.vision-hero-content{
+
+    width:86%;
+    max-width:1200px;
+
+    margin:auto;
+
+    padding-top:80px;
+}
+
+.vision-kicker{
+
+    font-size:11px;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    color:var(--gold);
+
+    margin-bottom:25px;
+}
+
+.vision-hero h1{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(58px,9vw,120px);
+
+    line-height:.95;
+
+    letter-spacing:-3px;
+
+    font-weight:400;
+
+    max-width:900px;
+}
+
+.vision-hero p{
+
+    max-width:620px;
+
+    margin-top:35px;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    color:rgba(255,255,255,.76);
+}
+
+.hero-line{
+
+    width:80px;
+
+    height:1px;
+
+    background:var(--gold);
+
+    margin-top:45px;
+}
+
+
+/* =====================================
+   COMMON
+===================================== */
+
+.vision-section{
+
+    padding:
+        125px 7%;
+}
+
+.vision-container{
+
+    width:100%;
+    max-width:1150px;
+
+    margin:auto;
+}
+
+.vision-label{
+
+    font-size:10px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    color:var(--gold-soft);
+
+    margin-bottom:20px;
+}
+
+.vision-title{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(40px,5vw,70px);
+
+    line-height:1.08;
+
+    font-weight:400;
+
+    color:var(--green-dark);
+
+    margin-bottom:30px;
+}
+
+.vision-text{
+
+    max-width:720px;
+
+    font-size:16px;
+
+    line-height:2;
+
+    color:var(--muted);
+}
+
+.vision-text p + p{
+    margin-top:22px;
+}
+
+
+/* =====================================
+   BIG STATEMENT
+===================================== */
+
+.statement{
+
+    background:var(--green-dark);
+
+    color:var(--cream);
+
+    text-align:center;
+
+    padding:
+        145px 7%;
+}
+
+.statement-inner{
+
+    max-width:1050px;
+
+    margin:auto;
+}
+
+.statement .vision-label{
+
+    color:var(--gold);
+}
+
+.statement h2{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(42px,6vw,78px);
+
+    line-height:1.15;
+
+    font-weight:400;
+}
+
+.statement p{
+
+    max-width:650px;
+
+    margin:
+        35px auto 0;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+    color:rgba(244,239,228,.62);
+}
+
+
+/* =====================================
+   CREATE EXPLORE GROW
+===================================== */
+
+.three-directions{
+
+    background:var(--cream);
+
+}
+
+.directions-intro{
+
+    max-width:750px;
+
+    margin-bottom:75px;
+}
+
+.direction-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:2px;
+}
+
+.direction-card{
+
+    min-height:390px;
+
+    padding:45px 35px;
+
+    background:var(--cream-soft);
+
+    border:
+        1px solid
+        rgba(32,56,44,.07);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    transition:
+        transform .4s ease,
+        background .4s ease;
+}
+
+.direction-card:hover{
+
+    transform:translateY(-7px);
+
+    background:#e3dac6;
+}
+
+.direction-number{
+
+    font-family:Georgia,serif;
+
+    font-size:18px;
+
+    color:var(--gold-soft);
+}
+
+.direction-card h3{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(34px,4vw,48px);
+
+    font-weight:400;
+
+    color:var(--green-dark);
+}
+
+.direction-card p{
+
+    font-size:13px;
+
+    line-height:1.9;
+
+    color:var(--muted);
+
+    max-width:330px;
+}
+
+
+/* =====================================
+   PROCESS
+===================================== */
+
+.process{
+
+    background:#fff;
+}
+
+.process-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:90px;
+
+    align-items:center;
+}
+
+.process-image{
+
+    height:620px;
+
+    overflow:hidden;
+}
+
+.process-image img{
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:
+        transform 1.2s ease;
+}
+
+.process-image:hover img{
+
+    transform:scale(1.04);
+}
+
+.process-list{
+
+    margin-top:45px;
+
+    border-top:
+        1px solid
+        rgba(39,52,44,.12);
+}
+
+.process-item{
+
+    display:grid;
+
+    grid-template-columns:
+        55px 1fr;
+
+    gap:20px;
+
+    padding:
+        24px 0;
+
+    border-bottom:
+        1px solid
+        rgba(39,52,44,.12);
+}
+
+.process-number{
+
+    font-family:Georgia,serif;
+
+    color:var(--gold-soft);
+
+    font-size:14px;
+}
+
+.process-item h3{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:24px;
+
+    font-weight:400;
+
+    color:var(--green-dark);
+
+    margin-bottom:8px;
+}
+
+.process-item p{
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    color:var(--muted);
+}
+
+
+/* =====================================
+   PRINCIPLES
+===================================== */
+
+.principles{
+
+    background:var(--green);
+
+    color:var(--cream);
+}
+
+.principles-intro{
+
+    max-width:750px;
+
+    margin-bottom:70px;
+}
+
+.principles .vision-label{
+
+    color:var(--gold);
+}
+
+.principles .vision-title{
+
+    color:var(--cream);
+}
+
+.principles .vision-text{
+
+    color:rgba(244,239,228,.65);
+}
+
+.principles-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:2px;
+}
+
+.principle{
+
+    min-height:300px;
+
+    padding:38px 28px;
+
+    background:
+        rgba(255,255,255,.045);
+
+    border:
+        1px solid
+        rgba(255,255,255,.08);
+}
+
+.principle-number{
+
+    font-family:Georgia,serif;
+
+    color:var(--gold);
+
+    font-size:16px;
+
+    margin-bottom:55px;
+}
+
+.principle h3{
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:25px;
+
+    font-weight:400;
+
+    margin-bottom:15px;
+}
+
+.principle p{
+
+    font-size:12px;
+
+    line-height:1.9;
+
+    color:rgba(244,239,228,.55);
+}
+
+
+/* =====================================
+   FUTURE
+===================================== */
+
+.future{
+
+    min-height:80vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background-image:
+        linear-gradient(
+            rgba(16,23,17,.28),
+            rgba(16,23,17,.78)
+        ),
+        url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2200&q=90");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    color:white;
+}
+
+.future-inner{
+
+    width:86%;
+
+    max-width:1150px;
+
+    margin:auto;
+}
+
+.future .vision-label{
+
+    color:var(--gold);
+}
+
+.future h2{
+
+    max-width:900px;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        clamp(45px,7vw,90px);
+
+    line-height:1.05;
+
+    font-weight:400;
+}
+
+.future p{
+
+    max-width:620px;
+
+    margin-top:30px;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    color:rgba(255,255,255,.68);
+}
+
+
+/* =====================================
+   CLOSING
+===================================== */
+
+.vision-closing{
+
+    background:var(--cream);
+
+    text-align:center;
+
+    padding:
+        145px 7%;
+}
+
+.vision-closing-inner{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+.vision-closing .vision-text{
+
+    margin:auto;
+}
+
+.closing-line{
+
+    width:70px;
+
+    height:1px;
+
+    background:var(--gold);
+
+    margin:
+        50px auto;
+}
+
+.vision-button{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:
+        16px 28px;
+
+    border:
+        1px solid
+        var(--green);
+
+    color:var(--green);
+
+    font-size:11px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    transition:.35s ease;
+}
+
+.vision-button:hover{
+
+    background:var(--green);
+
+    color:white;
+}
+
+
+/* =====================================
+   REVEAL
+===================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:
+        translateY(35px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+.reveal.show{
+
+    opacity:1;
+
+    transform:
+        translateY(0);
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:1000px){
+
+    .principles-grid{
+
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+}
+
+@media(max-width:900px){
+
+    .vision-section{
+
+        padding:90px 7%;
+    }
+
+    .process-grid{
+
+        grid-template-columns:1fr;
+
+        gap:55px;
+    }
+
+    .process-image{
+
+        height:480px;
+    }
+
+    .direction-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .vision-hero,
+    .future{
+
+        background-attachment:scroll;
+    }
+}
+
+@media(max-width:600px){
+
+    .vision-hero{
+
+        min-height:90vh;
+    }
+
+    .vision-hero-content{
+
+        width:86%;
+
+        padding-top:70px;
+    }
+
+    .vision-hero h1{
+
+        letter-spacing:-1px;
+    }
+
+    .vision-hero p{
+
+        font-size:14px;
+
+        line-height:1.8;
+    }
+
+    .vision-section{
+
+        padding:
+            75px 7%;
+    }
+
+    .statement,
+    .principles,
+    .vision-closing{
+
+        padding:
+            95px 7%;
+    }
+
+    .process-image{
+
+        height:390px;
+    }
+
+    .principles-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .principle{
+
+        min-height:250px;
+    }
+
+    .direction-card{
+
+        min-height:300px;
+    }
+
+    .future{
+
+        min-height:70vh;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     SHARED HEADER
+===================================== -->
+
+<div id="valiass-header"></div>
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="vision-hero">
+
+    <div class="vision-hero-content reveal">
+
+        <div class="vision-kicker">
+            Looking Ahead
+        </div>
+
+        <h1>
+            Our Vision
+        </h1>
+
+        <p>
+            We don't know every branch yet.
+            And that's the beauty of growing.
+            We want to stay open to ideas,
+            possibilities and unexpected directions.
+        </p>
+
+        <div class="hero-line"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     STATEMENT
+===================================== -->
+
+<section class="statement">
+
+    <div class="statement-inner reveal">
+
+        <div class="vision-label">
+            01 — The Vision
+        </div>
+
+        <h2>
+            We don't want to
+            predict the future.
+            We want to grow into it.
+        </h2>
+
+        <p>
+            The world changes.
+            People change.
+            Ideas change.
+            So our vision is not about knowing
+            everything that comes next.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CREATE / EXPLORE / GROW
+===================================== -->
+
+<section class="vision-section three-directions">
+
+    <div class="vision-container">
+
+        <div class="directions-intro reveal">
+
+            <div class="vision-label">
+                02 — Our Direction
+            </div>
+
+            <h2 class="vision-title">
+                Three simple things
+                guide us forward.
+            </h2>
+
+            <div class="vision-text">
+
+                <p>
+                    We want to create things that matter,
+                    explore things we don't yet understand,
+                    and keep growing through the process.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="direction-grid">
+
+
+            <div class="direction-card reveal">
+
+                <div class="direction-number">
+                    01
+                </div>
+
+                <h3>
+                    Create
+                </h3>
+
+                <p>
+                    Turn ideas into something real —
+                    stories, products, experiences,
+                    businesses and possibilities.
+                </p>
+
+            </div>
+
+
+            <div class="direction-card reveal">
+
+                <div class="direction-number">
+                    02
+                </div>
+
+                <h3>
+                    Explore
+                </h3>
+
+                <p>
+                    Stay curious.
+                    Try new directions.
+                    Ask questions.
+                    Discover what could exist.
+                </p>
+
+            </div>
+
+
+            <div class="direction-card reveal">
+
+                <div class="direction-number">
+                    03
+                </div>
+
+                <h3>
+                    Grow
+                </h3>
+
+                <p>
+                    Learn from every experiment,
+                    adapt with time and let each
+                    experience create the next branch.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     PROCESS
+===================================== -->
+
+<section class="vision-section process">
+
+    <div class="vision-container process-grid">
+
+        <div class="process-image reveal">
+
+            <img
+                src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=85"
+                alt="Creative workspace"
+            >
+
+        </div>
+
+
+        <div class="reveal">
+
+            <div class="vision-label">
+                03 — How We Grow
+            </div>
+
+            <h2 class="vision-title">
+                There is no
+                perfect first step.
+            </h2>
+
+            <div class="vision-text">
+
+                <p>
+                    Every meaningful thing starts
+                    somewhere.
+                </p>
+
+            </div>
+
+
+            <div class="process-list">
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        01
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Idea
+                        </h3>
+
+                        <p>
+                            Something catches our attention
+                            and makes us think.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        02
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Experiment
+                        </h3>
+
+                        <p>
+                            We give the idea a chance
+                            to become something real.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        03
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Learn
+                        </h3>
+
+                        <p>
+                            We listen, observe, improve
+                            and understand what works.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        04
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Grow
+                        </h3>
+
+                        <p>
+                            What works can become
+                            a new branch.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     PRINCIPLES
+===================================== -->
+
+<section class="vision-section principles">
+
+    <div class="vision-container">
+
+        <div class="principles-intro reveal">
+
+            <div class="vision-label">
+                04 — Principles
+            </div>
+
+            <h2 class="vision-title">
+                How we want
+                to grow.
+            </h2>
+
+            <div class="vision-text">
+
+                <p>
+                    Growth is not only about becoming bigger.
+                    It is also about becoming better,
+                    wiser and more useful.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="principles-grid">
+
+
+            <div class="principle reveal">
+
+                <div class="principle-number">
+                    01
+                </div>
+
+                <h3>
+                    Stay Human
+                </h3>
+
+                <p>
+                    People come before processes.
+                    Creativity should remain connected
+                    to real human experiences.
+                </p>
+
+            </div>
+
+
+            <div class="principle reveal">
+
+                <div class="principle-number">
+                    02
+                </div>
+
+                <h3>
+                    Stay Curious
+                </h3>
+
+                <p>
+                    Keep asking.
+                    Keep learning.
+                    Keep looking beyond
+                    what already exists.
+                </p>
+
+            </div>
+
+
+            <div class="principle reveal">
+
+                <div class="principle-number">
+                    03
+                </div>
+
+                <h3>
+                    Stay Grounded
+                </h3>
+
+                <p>
+                    New branches should never
+                    make us forget the roots
+                    that gave them life.
+                </p>
+
+            </div>
+
+
+            <div class="principle reveal">
+
+                <div class="principle-number">
+                    04
+                </div>
+
+                <h3>
+                    Keep Growing
+                </h3>
+
+                <p>
+                    There is always another lesson,
+                    another possibility and
+                    another direction to explore.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FUTURE
+===================================== -->
+
+<section class="future">
+
+    <div class="future-inner reveal">
+
+        <div class="vision-label">
+            05 — Tomorrow
+        </div>
+
+        <h2>
+            We don't know
+            every branch yet.
+            And that's okay.
+        </h2>
+
+        <p>
+            The future should have room for surprise.
+            We want VALIASS to remain open enough
+            for new ideas to find their own path.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CLOSING
+===================================== -->
+
+<section class="vision-closing">
+
+    <div class="vision-closing-inner reveal">
+
+        <div class="vision-label">
+            06 — The Next Step
+        </div>
+
+        <h2 class="vision-title">
+            Maybe the next branch
+            begins with a conversation.
+        </h2>
+
+        <div class="vision-text">
+
+            <p>
+                An idea, a collaboration, a question
+                or simply a thought worth exploring.
+            </p>
+
+            <p>
+                That is how many possibilities begin.
+            </p>
+
+        </div>
+
+        <div class="closing-line"></div>
+
+        <a
+            href="contact.html"
+            class="vision-button"
+        >
+            Start A Conversation
+
+            <span>
+                →
+            </span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     SHARED FOOTER
+===================================== -->
+
+<div id="valiass-footer"></div>
+
+
+<!-- =====================================
+     COMPONENT LOADER
+===================================== -->
+
+<script>
+
+async function loadComponent(
+    elementId,
+    componentPath
+){
+
+    try{
+
+        const response =
+            await fetch(componentPath);
+
+        if(!response.ok){
+
+            throw new Error(
+                `Could not load ${componentPath}`
+            );
+
+        }
+
+        const html =
+            await response.text();
+
+        document.getElementById(
+            elementId
+        ).innerHTML = html;
+
+    }
+
+    catch(error){
+
+        console.error(
+            "VALIASS component error:",
+            error
+        );
+
+    }
+
+}
+
+
+loadComponent(
+    "valiass-header",
+    "components/header.html"
+);
+
+
+loadComponent(
+    "valiass-footer",
+    "components/footer.html"
+);
+
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+
+const revealObserver =
+    new IntersectionObserver(
+
+        (entries) => {
+
+            entries.forEach(
+                (entry) => {
+
+                    if(
+                        entry.isIntersecting
+                    ){
+
+                        entry.target.classList.add(
+                            "show"
+                        );
+
+                        revealObserver.unobserve(
+                            entry.target
+                        );
+
+                    }
+
+                }
+            );
+
+        },
+
+        {
+            threshold:0.12
+        }
+
+    );
+
+
+revealElements.forEach(
+    (element) => {
+
+        revealObserver.observe(
+            element
+        );
+
+    }
+);
+
+</script>
+
+
+</body>
+</html>

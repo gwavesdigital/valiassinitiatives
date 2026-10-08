@@ -1,0 +1,1996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Family — VALIASS</title>
+
+<style>
+
+/* =========================================================
+   VALIASS FAMILY PAGE
+   ========================================================= */
+
+:root{
+    --milky:#fbfaf6;
+    --milky-soft:#f5f3ec;
+    --green:#20382c;
+    --green-dark:#101711;
+    --gold:#d0b46b;
+    --gold-soft:#b89c5d;
+    --text:#26332b;
+    --muted:#697168;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    background:var(--milky);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.header-space{
+    height:78px;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.family-hero{
+
+    min-height:78vh;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+
+    text-align:left;
+
+    color:white;
+
+    padding:0 7vw;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(8,18,12,.76) 0%,
+            rgba(8,18,12,.48) 42%,
+            rgba(8,18,12,.18) 78%,
+            rgba(8,18,12,.28) 100%
+        ),
+
+        /* SAMPLE HERO IMAGE */
+        url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2400&q=90")
+
+        center center / cover no-repeat;
+}
+
+.family-hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent 55%,
+            rgba(8,17,12,.58) 100%
+        );
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:720px;
+
+    padding:70px 0;
+}
+
+.hero-kicker{
+
+    font-size:13px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    color:#e2cc8b;
+
+    margin-bottom:24px;
+}
+
+.hero-content h1{
+
+    font-size:
+        clamp(48px,6.5vw,88px);
+
+    line-height:1.03;
+
+    font-weight:400;
+
+    letter-spacing:-2px;
+
+    margin-bottom:28px;
+
+    color:#ffffff;
+}
+
+.hero-content p{
+
+    max-width:650px;
+
+    margin:0;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    color:rgba(255,255,255,.86);
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.family-intro{
+
+    background:var(--milky);
+
+    padding:120px 25px;
+
+    text-align:center;
+}
+
+.family-intro-inner{
+
+    max-width:850px;
+    margin:auto;
+}
+
+.section-label{
+
+    font-size:12px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    color:var(--gold-soft);
+
+    margin-bottom:22px;
+}
+
+.family-intro h2{
+
+    font-size:
+        clamp(34px,5vw,58px);
+
+    font-weight:400;
+
+    line-height:1.15;
+
+    color:var(--green);
+
+    margin-bottom:28px;
+}
+
+.family-intro p{
+
+    font-size:19px;
+
+    line-height:1.9;
+
+    color:var(--muted);
+}
+
+
+/* =========================================================
+   FAMILY TREE
+   ========================================================= */
+
+.family-tree-section{
+
+    position:relative;
+
+    overflow:hidden;
+
+    min-height:1150px;
+
+    padding:
+        150px 25px
+        160px;
+
+    background:#17261d;
+
+    color:white;
+}
+
+
+/* =========================================================
+   BANYAN BACKGROUND
+   SAMPLE IMAGE
+   ========================================================= */
+
+.banyan-background{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:0;
+
+    /*
+       SAMPLE IMAGE:
+       Large Indian Banyan with aerial roots.
+       Later replace ONLY this URL with:
+       assets/family-banyan.jpg
+    */
+
+    background:
+
+        linear-gradient(
+            to bottom,
+            rgba(7,17,11,.08) 0%,
+            rgba(7,17,11,.16) 28%,
+            rgba(7,17,11,.30) 55%,
+            rgba(7,17,11,.54) 78%,
+            rgba(7,17,11,.80) 100%
+        ),
+
+        url("https://images.unsplash.com/photo-1711023458874-7d3f6f1e6b84?auto=format&fit=crop&w=2400&q=90")
+
+        center center / cover no-repeat;
+
+    filter:
+        saturate(.95)
+        contrast(1.05);
+
+    transform:scale(1.03);
+}
+
+
+/* =========================================================
+   GOLDEN ATMOSPHERE
+   ========================================================= */
+
+.family-tree-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:1;
+
+    pointer-events:none;
+
+    background:
+
+        radial-gradient(
+            ellipse at 50% 18%,
+            rgba(236,205,125,.20) 0%,
+            rgba(236,205,125,.06) 28%,
+            transparent 55%
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(5,14,9,.44),
+            transparent 28%,
+            transparent 72%,
+            rgba(5,14,9,.44)
+        );
+}
+
+
+/* =========================================================
+   CINEMATIC VIGNETTE
+   ========================================================= */
+
+.family-tree-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:2;
+
+    pointer-events:none;
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            transparent 18%,
+            rgba(4,12,8,.15) 58%,
+            rgba(4,12,8,.65) 100%
+        );
+}
+
+
+/* =========================================================
+   TREE CONTENT
+   ========================================================= */
+
+.family-tree-content{
+
+    position:relative;
+
+    z-index:3;
+
+    max-width:1250px;
+
+    margin:auto;
+}
+
+
+/* =========================================================
+   TREE HEADING
+   ========================================================= */
+
+.tree-heading{
+
+    max-width:760px;
+
+    margin:
+        0 auto 75px;
+
+    text-align:center;
+}
+
+.tree-heading .section-label{
+
+    color:#dfc477;
+
+    text-shadow:
+        0 2px 20px rgba(0,0,0,.5);
+}
+
+.tree-heading h2{
+
+    color:white;
+
+    font-size:
+        clamp(42px,5vw,68px);
+
+    font-weight:400;
+
+    line-height:1.05;
+
+    letter-spacing:-1.5px;
+
+    text-shadow:
+        0 4px 30px rgba(0,0,0,.75);
+
+    margin-bottom:22px;
+}
+
+.tree-heading p{
+
+    color:rgba(255,255,255,.82);
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    text-shadow:
+        0 2px 15px rgba(0,0,0,.8);
+}
+
+
+/* =========================================================
+   FAMILY TREE PANEL
+   ========================================================= */
+
+.family-tree-diagram{
+
+    position:relative;
+
+    max-width:1100px;
+
+    margin:auto;
+
+    padding:
+        65px 45px
+        75px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.17),
+            rgba(255,255,255,.045)
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.23);
+
+    box-shadow:
+
+        0 35px 100px
+        rgba(0,0,0,.40),
+
+        inset 0 1px 0
+        rgba(255,255,255,.15);
+
+    backdrop-filter:blur(7px);
+    -webkit-backdrop-filter:blur(7px);
+}
+
+
+/* =========================================================
+   ANCESTRAL LINES
+   ========================================================= */
+
+.ancestor-row{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:90px;
+
+    align-items:start;
+
+    position:relative;
+}
+
+.ancestor-column{
+
+    text-align:center;
+}
+
+.family-name{
+
+    font-size:18px;
+
+    letter-spacing:.5px;
+
+    color:#ffffff;
+
+    line-height:1.5;
+
+    text-shadow:
+        0 2px 15px rgba(0,0,0,.85);
+}
+
+.family-plus{
+
+    display:block;
+
+    margin:10px 0;
+
+    font-size:18px;
+
+    color:#e0c477;
+}
+
+.family-line{
+
+    width:1px;
+
+    height:42px;
+
+    margin:12px auto;
+
+    background:
+
+        linear-gradient(
+            to bottom,
+            rgba(224,196,119,.85),
+            rgba(255,255,255,.30)
+        );
+}
+
+
+/* =========================================================
+   CENTRAL COUPLE
+   ========================================================= */
+
+.central-couple{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    position:relative;
+}
+
+.central-couple::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-60px;
+
+    left:25%;
+
+    width:50%;
+
+    height:1px;
+
+    background:
+
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(224,196,119,.65),
+            transparent
+        );
+}
+
+.central-names{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:25px;
+}
+
+.central-name{
+
+    font-size:22px;
+
+    color:#ffffff;
+
+    text-shadow:
+        0 2px 15px rgba(0,0,0,.85);
+}
+
+.central-symbol{
+
+    color:#e0c477;
+
+    font-size:20px;
+}
+
+
+/* =========================================================
+   CHILDREN
+   ========================================================= */
+
+.children-area{
+
+    position:relative;
+
+    margin-top:70px;
+
+    padding-top:40px;
+}
+
+.children-area::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:25%;
+
+    width:50%;
+
+    height:1px;
+
+    background:
+
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(224,196,119,.65),
+            transparent
+        );
+}
+
+.children-area::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:50%;
+
+    width:1px;
+
+    height:38px;
+
+    background:
+        rgba(224,196,119,.68);
+}
+
+.children{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:60px;
+
+    position:relative;
+}
+
+.child{
+
+    text-align:center;
+
+    position:relative;
+}
+
+.child::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-40px;
+
+    left:50%;
+
+    width:1px;
+
+    height:40px;
+
+    background:
+        rgba(224,196,119,.68);
+}
+
+.child-name{
+
+    font-size:19px;
+
+    color:#ffffff;
+
+    text-shadow:
+        0 2px 15px rgba(0,0,0,.85);
+}
+
+
+/* =========================================================
+   NEXT BRANCH
+   ========================================================= */
+
+.next-generation{
+
+    margin-top:65px;
+
+    text-align:center;
+
+    position:relative;
+
+    padding-top:45px;
+}
+
+.next-generation::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:50%;
+
+    width:1px;
+
+    height:45px;
+
+    background:
+        rgba(224,196,119,.68);
+}
+
+.next-name{
+
+    font-size:22px;
+
+    color:#ffffff;
+
+    margin-bottom:22px;
+
+    text-shadow:
+        0 2px 15px rgba(0,0,0,.85);
+}
+
+.next-branch{
+
+    width:1px;
+
+    height:45px;
+
+    background:
+
+        linear-gradient(
+            to bottom,
+            rgba(224,196,119,.85),
+            rgba(255,255,255,.30)
+        );
+
+    margin:auto;
+}
+
+.next-label{
+
+    display:inline-block;
+
+    margin-top:18px;
+
+    padding:
+        10px 22px;
+
+    border:
+        1px solid
+        rgba(224,196,119,.60);
+
+    color:#dfc477;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    background:
+        rgba(10,22,15,.30);
+}
+
+
+/* =========================================================
+   BANYAN MESSAGE
+   ========================================================= */
+
+.banyan-message{
+
+    max-width:800px;
+
+    margin:
+        65px auto 0;
+
+    padding:
+        50px 40px;
+
+    text-align:center;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            rgba(8,20,13,.70),
+            rgba(8,20,13,.42)
+        );
+
+    border:
+        1px solid
+        rgba(224,196,119,.30);
+
+    box-shadow:
+        0 30px 70px
+        rgba(0,0,0,.38);
+
+    backdrop-filter:blur(9px);
+    -webkit-backdrop-filter:blur(9px);
+}
+
+.banyan-message h3{
+
+    color:white;
+
+    font-size:
+        clamp(29px,4vw,45px);
+
+    font-weight:400;
+
+    line-height:1.28;
+
+    margin-bottom:25px;
+}
+
+.banyan-message p{
+
+    color:
+        rgba(255,255,255,.75);
+
+    font-size:17px;
+
+    line-height:1.85;
+}
+
+.shelter-line{
+
+    margin-top:35px;
+
+    text-align:center;
+
+    color:#dfc477;
+
+    font-size:14px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+}
+
+
+/* =========================================================
+   TEXT SECTIONS
+   ========================================================= */
+
+.family-section{
+
+    padding:
+        120px 25px;
+}
+
+.family-section-inner{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+.family-section.milky{
+    background:var(--milky);
+}
+
+.family-section.soft{
+    background:var(--milky-soft);
+}
+
+.family-section h2{
+
+    font-size:
+        clamp(36px,5vw,58px);
+
+    line-height:1.15;
+
+    font-weight:400;
+
+    color:var(--green);
+
+    margin-bottom:30px;
+}
+
+.family-section p{
+
+    font-size:19px;
+
+    line-height:1.95;
+
+    color:var(--muted);
+
+    max-width:780px;
+}
+
+
+/* =========================================================
+   VALIASS CINEMATIC SECTION
+   ========================================================= */
+
+.valiass-statement{
+
+    position:relative;
+
+    min-height:65vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:90px 25px;
+
+    background:
+
+        linear-gradient(
+            rgba(13,27,19,.62),
+            rgba(13,27,19,.78)
+        ),
+
+        /* SAMPLE GROWTH IMAGE */
+        url("https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=2200&q=90")
+
+        center center / cover no-repeat;
+}
+
+.valiass-statement-inner{
+
+    max-width:850px;
+}
+
+.valiass-statement h2{
+
+    font-size:
+        clamp(38px,6vw,72px);
+
+    font-weight:400;
+
+    line-height:1.1;
+
+    margin-bottom:28px;
+}
+
+.valiass-statement p{
+
+    font-size:19px;
+
+    line-height:1.9;
+
+    color:
+        rgba(255,255,255,.80);
+}
+
+
+/* =========================================================
+   LEGACY
+   ========================================================= */
+
+.legacy{
+
+    background:var(--milky);
+
+    padding:
+        125px 25px;
+
+    text-align:center;
+}
+
+.legacy-inner{
+
+    max-width:850px;
+
+    margin:auto;
+}
+
+.legacy h2{
+
+    font-size:
+        clamp(38px,5vw,60px);
+
+    font-weight:400;
+
+    color:var(--green);
+
+    margin-bottom:30px;
+}
+
+.legacy p{
+
+    font-size:19px;
+
+    line-height:1.95;
+
+    color:var(--muted);
+
+    margin-bottom:35px;
+}
+
+.legacy-line{
+
+    font-size:20px;
+
+    color:#9c824b;
+
+    letter-spacing:1px;
+}
+
+
+/* =========================================================
+   CTA
+   ========================================================= */
+
+.family-cta{
+
+    background:var(--green);
+
+    color:white;
+
+    padding:
+        120px 25px;
+
+    text-align:center;
+}
+
+.family-cta-inner{
+
+    max-width:800px;
+
+    margin:auto;
+}
+
+.family-cta h2{
+
+    font-size:
+        clamp(40px,6vw,68px);
+
+    font-weight:400;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+}
+
+.family-cta p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:
+        rgba(255,255,255,.72);
+
+    margin-bottom:38px;
+}
+
+.cta-button{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+        15px 28px;
+
+    border:
+        1px solid
+        rgba(208,180,107,.75);
+
+    color:#e0c984;
+
+    font-size:13px;
+
+    letter-spacing:1.5px;
+
+    transition:.3s ease;
+}
+
+.cta-button:hover{
+
+    background:var(--gold);
+
+    color:var(--green-dark);
+}
+
+
+/* =========================================================
+   REVEAL
+   ========================================================= */
+
+.reveal{
+
+    opacity:0;
+
+    transform:
+        translateY(35px);
+
+    transition:
+        opacity .9s ease,
+        transform .9s ease;
+}
+
+.reveal.visible{
+
+    opacity:1;
+
+    transform:
+        translateY(0);
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media(max-width:800px){
+
+    .family-hero{
+
+        min-height:70vh;
+
+        padding:0 25px;
+    }
+
+    .hero-content h1{
+        font-size:52px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .family-tree-section{
+
+        min-height:auto;
+
+        padding:
+            100px 15px
+            110px;
+    }
+
+    .family-tree-diagram{
+
+        padding:
+            45px 15px
+            55px;
+    }
+
+    .tree-heading{
+        margin-bottom:50px;
+    }
+
+    .tree-heading h2{
+        font-size:43px;
+    }
+
+    .ancestor-row{
+        gap:25px;
+    }
+
+    .family-name{
+        font-size:13px;
+    }
+
+    .central-names{
+        gap:12px;
+    }
+
+    .central-name{
+        font-size:16px;
+    }
+
+    .children{
+        gap:20px;
+    }
+
+    .child-name{
+        font-size:15px;
+    }
+
+    .next-name{
+        font-size:17px;
+    }
+
+    .banyan-message{
+        padding:35px 22px;
+    }
+
+    .banyan-message h3{
+        font-size:30px;
+    }
+
+    .banyan-message p{
+        font-size:15px;
+    }
+
+    .shelter-line{
+        font-size:12px;
+    }
+}
+
+@media(max-width:480px){
+
+    .family-tree-section{
+        padding-left:10px;
+        padding-right:10px;
+    }
+
+    .ancestor-row{
+        gap:12px;
+    }
+
+    .family-name{
+        font-size:11px;
+    }
+
+    .central-name{
+        font-size:14px;
+    }
+
+    .child-name{
+        font-size:12px;
+    }
+
+    .next-name{
+        font-size:15px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+     ===================================================== -->
+
+<div id="header-placeholder"></div>
+
+<div class="header-space"></div>
+
+
+<!-- =====================================================
+     HERO
+     ===================================================== -->
+
+<section class="family-hero">
+
+    <div class="hero-content">
+
+        <div class="hero-kicker">
+            Family
+        </div>
+
+        <h1>
+            Before there was a name,
+            there was a family.
+        </h1>
+
+        <p>
+            Before there were ideas, there were values.
+            Before there were branches, there were roots.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INTRO
+     ===================================================== -->
+
+<section class="family-intro reveal">
+
+    <div class="family-intro-inner">
+
+        <div class="section-label">
+            Where Everything Begins
+        </div>
+
+        <h2>
+            A story is never built by one generation.
+        </h2>
+
+        <p>
+            It grows quietly through people,
+            relationships, experiences and values —
+            carried from one generation to another.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FAMILY TREE + BANYAN
+     ===================================================== -->
+
+<section class="family-tree-section reveal">
+
+    <div class="banyan-background"></div>
+
+    <div class="family-tree-content">
+
+
+        <div class="tree-heading">
+
+            <div class="section-label">
+                Our Family
+            </div>
+
+            <h2>
+                The roots behind us.
+            </h2>
+
+            <p>
+                Every branch begins somewhere.
+                Every branch carries something forward.
+            </p>
+
+        </div>
+
+
+        <!-- FAMILY TREE -->
+
+        <div class="family-tree-diagram">
+
+
+            <div class="ancestor-row">
+
+
+                <!-- LEFT -->
+
+                <div class="ancestor-column">
+
+                    <div class="family-name">
+
+                        MASINA SURANNA
+                        <br>
+                        +
+                        <br>
+                        MANIKYAM
+
+                    </div>
+
+                    <div class="family-line"></div>
+
+                    <div class="family-name">
+
+                        VISWANADHAM
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT -->
+
+                <div class="ancestor-column">
+
+                    <div class="family-name">
+
+                        MADDIPATI SUBBANNA
+
+                    </div>
+
+                    <div class="family-line"></div>
+
+                    <div class="family-name">
+
+                        MADDIPATI VENKATA RAJU
+
+                    </div>
+
+                    <span class="family-plus">
+                        +
+                    </span>
+
+                    <div class="family-name">
+
+                        SATHYAVATHI
+
+                    </div>
+
+                    <div class="family-line"></div>
+
+                    <div class="family-name">
+
+                        VENKATA LAKSHMI
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CENTRAL COUPLE -->
+
+            <div class="central-couple">
+
+                <div class="central-names">
+
+                    <div class="central-name">
+                        VISWANADHAM
+                    </div>
+
+                    <div class="central-symbol">
+                        +
+                    </div>
+
+                    <div class="central-name">
+                        VENKATA LAKSHMI
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHILDREN -->
+
+            <div class="children-area">
+
+                <div class="children">
+
+                    <div class="child">
+
+                        <div class="child-name">
+                            VENKATA ALIAS SURI
+                        </div>
+
+                    </div>
+
+                    <div class="child">
+
+                        <div class="child-name">
+                            VENKATA ALIAS SUBBU
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="next-generation">
+
+                    <div class="next-name">
+                        VEERA ALIAS SKANDA
+                    </div>
+
+                    <div class="next-branch"></div>
+
+                    <div class="next-label">
+                        The Next Branch
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SHELTER MESSAGE -->
+
+        <div class="banyan-message">
+
+            <h3>
+                A tree is not only measured by
+                how high it grows,
+                but by how many it can shelter.
+            </h3>
+
+            <p>
+                Like the Banyan, a family grows through
+                generations — creating roots, branches,
+                connections and a place for many to belong.
+            </p>
+
+        </div>
+
+
+        <div class="shelter-line">
+
+            One family.
+            Many lives.
+            One shelter.
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     ROOTS
+     ===================================================== -->
+
+<section class="family-section milky reveal">
+
+    <div class="family-section-inner">
+
+        <div class="section-label">
+            Roots
+        </div>
+
+        <h2>
+            Where We Begin
+        </h2>
+
+        <p>
+            Roots are more than the people who came before us.
+            They are the things they quietly left within us.
+            Family, relationships, traditions, struggles, love,
+            simple ways of living that shape who we become.
+            Roots don't ask to be seen.
+            They simply keep us grounded.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     VALUES
+     ===================================================== -->
+
+<section class="family-section soft reveal">
+
+    <div class="family-section-inner">
+
+        <div class="section-label">
+            Values
+        </div>
+
+        <h2>
+            What We Carry
+        </h2>
+
+        <p>
+            With every generation, something continues.
+            Respect for people.
+            Standing together.
+            Keeping our word.
+            Learning from life.
+            Staying connected to where we come from.
+            These aren't written rules.
+            They are values lived, experienced and passed forward.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     EXPERIENCE
+     ===================================================== -->
+
+<section class="family-section milky reveal">
+
+    <div class="family-section-inner">
+
+        <div class="section-label">
+            Experience
+        </div>
+
+        <h2>
+            What Life Teaches
+        </h2>
+
+        <p>
+            Roots give us stability.
+            Life gives us experience.
+            Every generation walks a different path.
+            Different choices.
+            Different challenges.
+            Different dreams.
+            But every experience adds another layer to the tree.
+            What we experience becomes what we understand.
+            What we understand becomes what we carry forward.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     IDEAS
+     ===================================================== -->
+
+<section class="family-section soft reveal">
+
+    <div class="family-section-inner">
+
+        <div class="section-label">
+            Ideas
+        </div>
+
+        <h2>
+            What Begins to Grow
+        </h2>
+
+        <p>
+            When roots become strong and experience becomes wisdom,
+            ideas begin to take shape.
+            Some ideas remain thoughts.
+            Some become experiments.
+            And some become something real.
+            Different direction.
+            Same roots.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     VALIASS
+     ===================================================== -->
+
+<section class="valiass-statement reveal">
+
+    <div class="valiass-statement-inner">
+
+        <div class="section-label">
+            VALIASS
+        </div>
+
+        <h2>
+            One more branch
+            in a much bigger story.
+        </h2>
+
+        <p>
+            VALIASS is not the beginning of the story.
+            It is one more branch in a story that started much earlier.
+            A place where our roots, values and experiences come together
+            with new ideas.
+            Not to repeat the past, but to carry its strength into the future.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     LEGACY
+     ===================================================== -->
+
+<section class="legacy reveal">
+
+    <div class="legacy-inner">
+
+        <div class="section-label">
+            Legacy
+        </div>
+
+        <h2>
+            What We Leave Behind
+        </h2>
+
+        <p>
+            A tree doesn't grow for one season.
+            It grows through generations.
+            One branch becomes another.
+            One idea creates another possibility.
+            One generation leaves something for the next.
+            Roots to remember.
+            Values to live by.
+            Experience to learn from.
+            Branches to grow.
+        </p>
+
+        <div class="legacy-line">
+
+            One origin.
+            Strong roots.
+            Many possibilities.
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CTA
+     ===================================================== -->
+
+<section class="family-cta reveal">
+
+    <div class="family-cta-inner">
+
+        <h2>
+            Every branch starts somewhere.
+        </h2>
+
+        <p>
+            And every new possibility begins with a conversation.
+        </p>
+
+        <a
+            href="contact.html"
+            class="cta-button"
+        >
+            Start A Conversation →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+
+<div id="footer-placeholder"></div>
+
+
+<script>
+
+/* =========================================================
+   LOAD HEADER / FOOTER
+   ========================================================= */
+
+async function loadComponent(
+    elementId,
+    filePath
+){
+
+    try{
+
+        const response =
+            await fetch(filePath);
+
+        if(!response.ok){
+
+            throw new Error(
+                "Unable to load " +
+                filePath
+            );
+
+        }
+
+        const html =
+            await response.text();
+
+        document
+            .getElementById(elementId)
+            .innerHTML = html;
+
+
+        /* ACTIVE PAGE */
+
+        if(
+            elementId ===
+            "header-placeholder"
+        ){
+
+            let currentPage =
+                window.location.pathname
+                    .split("/")
+                    .pop()
+                    .toLowerCase();
+
+
+            if(
+                currentPage === "" ||
+                currentPage === "/"
+            ){
+
+                currentPage =
+                    "index.html";
+
+            }
+
+
+            const links =
+                document.querySelectorAll(
+                    ".valiass-nav a[data-page]"
+                );
+
+
+            links.forEach(
+                function(link){
+
+                    const page =
+                        link
+                            .getAttribute(
+                                "data-page"
+                            )
+                            .toLowerCase();
+
+
+                    if(
+                        page ===
+                        currentPage
+                    ){
+
+                        link.classList.add(
+                            "active"
+                        );
+
+                    }
+
+                }
+            );
+
+        }
+
+    }catch(error){
+
+        console.error(
+            error
+        );
+
+    }
+
+}
+
+
+loadComponent(
+    "header-placeholder",
+    "components/header.html"
+);
+
+loadComponent(
+    "footer-placeholder",
+    "components/footer.html"
+);
+
+
+/* =========================================================
+   REVEAL
+   ========================================================= */
+
+const reveals =
+    document.querySelectorAll(
+        ".reveal"
+    );
+
+
+const observer =
+    new IntersectionObserver(
+        function(entries){
+
+            entries.forEach(
+                function(entry){
+
+                    if(
+                        entry.isIntersecting
+                    ){
+
+                        entry
+                            .target
+                            .classList
+                            .add("visible");
+
+                        observer
+                            .unobserve(
+                                entry.target
+                            );
+
+                    }
+
+                }
+            );
+
+        },
+        {
+            threshold:.12
+        }
+    );
+
+
+reveals.forEach(
+    function(element){
+
+        observer.observe(
+            element
+        );
+
+    }
+);
+
+
+/* =========================================================
+   BANYAN PARALLAX
+   ========================================================= */
+
+const banyan =
+    document.querySelector(
+        ".banyan-background"
+    );
+
+
+if(banyan){
+
+    window.addEventListener(
+        "scroll",
+        function(){
+
+            const section =
+                document.querySelector(
+                    ".family-tree-section"
+                );
+
+            if(!section){
+                return;
+            }
+
+            const rect =
+                section.getBoundingClientRect();
+
+            const h =
+                window.innerHeight;
+
+
+            if(
+                rect.bottom > 0 &&
+                rect.top < h
+            ){
+
+                const progress =
+                    (
+                        h - rect.top
+                    )
+                    /
+                    (
+                        h + rect.height
+                    );
+
+
+                const movement =
+                    (
+                        progress - .5
+                    ) * 18;
+
+
+                banyan.style.transform =
+                    "scale(1.03) translateY("
+                    +
+                    movement
+                    +
+                    "px)";
+
+            }
+
+        },
+        {
+            passive:true
+        }
+    );
+
+}
+
+</script>
+
+</body>
+</html>
